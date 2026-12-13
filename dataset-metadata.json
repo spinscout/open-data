@@ -1,0 +1,18 @@
+{
+  "title": "Kick Slot Streaming & Provider-Verified Slot RTP Dataset (SpinScout)",
+  "id": "REPLACE_WITH_KAGGLE_USERNAME/spinscout-kick-slots-rtp",
+  "licenses": [
+    {
+      "name": "CC-BY-SA-4.0"
+    }
+  ],
+  "subtitle": "Weekly Kick slot/casino streaming rankings and 2,500+ provider-verified slot RTPs from SpinScout",
+  "description": "Open datasets maintained weekly by SpinScout (https://spinscout.org/data): (1) kick-weekly-latest.csv — weekly rankings of slots, online casinos, and game providers observed on live Kick slot streams via hourly visual recognition; (2) slots-rtp.csv — provider-verified Return-to-Player (RTP) percentages read directly from each game studio's official game pages with verification dates. Full methodology: https://spinscout.org/methodology.",
+  "keywords": [
+    "gambling",
+    "games",
+    "streaming",
+    "business",
+    "online communities"
+  ]
+}

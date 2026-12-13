@@ -1,0 +1,142 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="680" viewBox="0 0 1200 680" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Roboto, sans-serif">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#0b1120"/>
+      <stop offset="100%" stop-color="#0f172a"/>
+    </linearGradient>
+    <linearGradient id="barBlue" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#38bdf8"/>
+      <stop offset="100%" stop-color="#3b82f6"/>
+    </linearGradient>
+    <linearGradient id="barGold" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#f59e0b"/>
+      <stop offset="100%" stop-color="#fbbf24"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="680" rx="20" fill="url(#bg)"/>
+  <text x="48" y="58" fill="#f8fafc" font-size="28" font-weight="800">Kick Live Slot Streams — Weekly Rankings</text>
+  <text x="48" y="86" fill="#94a3b8" font-size="15">Week of 2026-12-06 to 2026-12-12 · Distinct streamers seen per game / casino (hourly vision checks)</text>
+
+  <text x="48" y="136" fill="#38bdf8" font-size="15" font-weight="700" letter-spacing="0.06em">MOST-STREAMED SLOTS (DISTINCT STREAMERS)</text>
+  
+        <g transform="translate(48, 152)">
+          <text x="0" y="14" fill="#e2e8f0" font-size="14" font-weight="600">Gates of Olympus</text>
+          <text x="460" y="14" text-anchor="end" fill="#94a3b8" font-size="12">Pragmatic Play · peak 43,114</text>
+          <rect x="0" y="22" width="460" height="18" rx="6" fill="#1e293b" />
+          <rect x="0" y="22" width="460" height="18" rx="6" fill="url(#barBlue)" />
+          <text x="470" y="36" fill="#f8fafc" font-size="13" font-weight="700">265</text>
+        </g>
+        <g transform="translate(48, 206)">
+          <text x="0" y="14" fill="#e2e8f0" font-size="14" font-weight="600">Sweet Bonanza</text>
+          <text x="460" y="14" text-anchor="end" fill="#94a3b8" font-size="12">Pragmatic Play · peak 7,825</text>
+          <rect x="0" y="22" width="460" height="18" rx="6" fill="#1e293b" />
+          <rect x="0" y="22" width="344" height="18" rx="6" fill="url(#barBlue)" />
+          <text x="354" y="36" fill="#f8fafc" font-size="13" font-weight="700">198</text>
+        </g>
+        <g transform="translate(48, 260)">
+          <text x="0" y="14" fill="#e2e8f0" font-size="14" font-weight="600">Wanted Dead or a Wild</text>
+          <text x="460" y="14" text-anchor="end" fill="#94a3b8" font-size="12">Hacksaw Gaming · peak 9,973</text>
+          <rect x="0" y="22" width="460" height="18" rx="6" fill="#1e293b" />
+          <rect x="0" y="22" width="205" height="18" rx="6" fill="url(#barBlue)" />
+          <text x="215" y="36" fill="#f8fafc" font-size="13" font-weight="700">118</text>
+        </g>
+        <g transform="translate(48, 314)">
+          <text x="0" y="14" fill="#e2e8f0" font-size="14" font-weight="600">Big Bass Bonanza</text>
+          <text x="460" y="14" text-anchor="end" fill="#94a3b8" font-size="12">Pragmatic Play · peak 4,891</text>
+          <rect x="0" y="22" width="460" height="18" rx="6" fill="#1e293b" />
+          <rect x="0" y="22" width="172" height="18" rx="6" fill="url(#barBlue)" />
+          <text x="182" y="36" fill="#f8fafc" font-size="13" font-weight="700">99</text>
+        </g>
+        <g transform="translate(48, 368)">
+          <text x="0" y="14" fill="#e2e8f0" font-size="14" font-weight="600">Sweet Bonanza Xmas</text>
+          <text x="460" y="14" text-anchor="end" fill="#94a3b8" font-size="12">Pragmatic Play · peak 5,952</text>
+          <rect x="0" y="22" width="460" height="18" rx="6" fill="#1e293b" />
+          <rect x="0" y="22" width="156" height="18" rx="6" fill="url(#barBlue)" />
+          <text x="166" y="36" fill="#f8fafc" font-size="13" font-weight="700">90</text>
+        </g>
+        <g transform="translate(48, 422)">
+          <text x="0" y="14" fill="#e2e8f0" font-size="14" font-weight="600">Duck Hunters</text>
+          <text x="460" y="14" text-anchor="end" fill="#94a3b8" font-size="12">Nolimit City · peak 2,367</text>
+          <rect x="0" y="22" width="460" height="18" rx="6" fill="#1e293b" />
+          <rect x="0" y="22" width="116" height="18" rx="6" fill="url(#barBlue)" />
+          <text x="126" y="36" fill="#f8fafc" font-size="13" font-weight="700">67</text>
+        </g>
+        <g transform="translate(48, 476)">
+          <text x="0" y="14" fill="#e2e8f0" font-size="14" font-weight="600">Sugar Rush 1000</text>
+          <text x="460" y="14" text-anchor="end" fill="#94a3b8" font-size="12">Pragmatic Play · peak 7,419</text>
+          <rect x="0" y="22" width="460" height="18" rx="6" fill="#1e293b" />
+          <rect x="0" y="22" width="115" height="18" rx="6" fill="url(#barBlue)" />
+          <text x="125" y="36" fill="#f8fafc" font-size="13" font-weight="700">66</text>
+        </g>
+        <g transform="translate(48, 530)">
+          <text x="0" y="14" fill="#e2e8f0" font-size="14" font-weight="600">The Dog House Megaways</text>
+          <text x="460" y="14" text-anchor="end" fill="#94a3b8" font-size="12">Pragmatic Play · peak 23,181</text>
+          <rect x="0" y="22" width="460" height="18" rx="6" fill="#1e293b" />
+          <rect x="0" y="22" width="113" height="18" rx="6" fill="url(#barBlue)" />
+          <text x="123" y="36" fill="#f8fafc" font-size="13" font-weight="700">65</text>
+        </g>
+
+  <text x="630" y="136" fill="#fbbf24" font-size="15" font-weight="700" letter-spacing="0.06em">CASINOS SEEN ON STREAM (DISTINCT STREAMERS)</text>
+  
+        <g transform="translate(630, 152)">
+          <text x="0" y="14" fill="#e2e8f0" font-size="14" font-weight="600">Stake</text>
+          <text x="460" y="14" text-anchor="end" fill="#94a3b8" font-size="12">64,879 sightings</text>
+          <rect x="0" y="22" width="460" height="18" rx="6" fill="#1e293b" />
+          <rect x="0" y="22" width="460" height="18" rx="6" fill="url(#barGold)" />
+          <text x="470" y="36" fill="#f8fafc" font-size="13" font-weight="700">811</text>
+        </g>
+        <g transform="translate(630, 206)">
+          <text x="0" y="14" fill="#e2e8f0" font-size="14" font-weight="600">Roobet</text>
+          <text x="460" y="14" text-anchor="end" fill="#94a3b8" font-size="12">12,633 sightings</text>
+          <rect x="0" y="22" width="460" height="18" rx="6" fill="#1e293b" />
+          <rect x="0" y="22" width="95" height="18" rx="6" fill="url(#barGold)" />
+          <text x="105" y="36" fill="#f8fafc" font-size="13" font-weight="700">167</text>
+        </g>
+        <g transform="translate(630, 260)">
+          <text x="0" y="14" fill="#e2e8f0" font-size="14" font-weight="600">Rainbet</text>
+          <text x="460" y="14" text-anchor="end" fill="#94a3b8" font-size="12">11,178 sightings</text>
+          <rect x="0" y="22" width="460" height="18" rx="6" fill="#1e293b" />
+          <rect x="0" y="22" width="84" height="18" rx="6" fill="url(#barGold)" />
+          <text x="94" y="36" fill="#f8fafc" font-size="13" font-weight="700">148</text>
+        </g>
+        <g transform="translate(630, 314)">
+          <text x="0" y="14" fill="#e2e8f0" font-size="14" font-weight="600">Shuffle</text>
+          <text x="460" y="14" text-anchor="end" fill="#94a3b8" font-size="12">7,805 sightings</text>
+          <rect x="0" y="22" width="460" height="18" rx="6" fill="#1e293b" />
+          <rect x="0" y="22" width="53" height="18" rx="6" fill="url(#barGold)" />
+          <text x="63" y="36" fill="#f8fafc" font-size="13" font-weight="700">94</text>
+        </g>
+        <g transform="translate(630, 368)">
+          <text x="0" y="14" fill="#e2e8f0" font-size="14" font-weight="600">Gamba</text>
+          <text x="460" y="14" text-anchor="end" fill="#94a3b8" font-size="12">6,014 sightings</text>
+          <rect x="0" y="22" width="460" height="18" rx="6" fill="#1e293b" />
+          <rect x="0" y="22" width="47" height="18" rx="6" fill="url(#barGold)" />
+          <text x="57" y="36" fill="#f8fafc" font-size="13" font-weight="700">83</text>
+        </g>
+        <g transform="translate(630, 422)">
+          <text x="0" y="14" fill="#e2e8f0" font-size="14" font-weight="600">1xBet</text>
+          <text x="460" y="14" text-anchor="end" fill="#94a3b8" font-size="12">1,345 sightings</text>
+          <rect x="0" y="22" width="460" height="18" rx="6" fill="#1e293b" />
+          <rect x="0" y="22" width="33" height="18" rx="6" fill="url(#barGold)" />
+          <text x="43" y="36" fill="#f8fafc" font-size="13" font-weight="700">58</text>
+        </g>
+        <g transform="translate(630, 476)">
+          <text x="0" y="14" fill="#e2e8f0" font-size="14" font-weight="600">BC Game</text>
+          <text x="460" y="14" text-anchor="end" fill="#94a3b8" font-size="12">1,378 sightings</text>
+          <rect x="0" y="22" width="460" height="18" rx="6" fill="#1e293b" />
+          <rect x="0" y="22" width="23" height="18" rx="6" fill="url(#barGold)" />
+          <text x="33" y="36" fill="#f8fafc" font-size="13" font-weight="700">41</text>
+        </g>
+        <g transform="translate(630, 530)">
+          <text x="0" y="14" fill="#e2e8f0" font-size="14" font-weight="600">Gamdom</text>
+          <text x="460" y="14" text-anchor="end" fill="#94a3b8" font-size="12">1,914 sightings</text>
+          <rect x="0" y="22" width="460" height="18" rx="6" fill="#1e293b" />
+          <rect x="0" y="22" width="22" height="18" rx="6" fill="url(#barGold)" />
+          <text x="32" y="36" fill="#f8fafc" font-size="13" font-weight="700">39</text>
+        </g>
+
+  <line x1="48" y1="604" x2="1152" y2="604" stroke="#1e293b" stroke-width="1"/>
+  <text x="48" y="632" fill="#cbd5e1" font-size="13">Top studios: Pragmatic Play (1,148) · Hacksaw Gaming (537) · Nolimit City (206) · BGaming (119)</text>
+  <text x="48" y="656" fill="#64748b" font-size="12">Source: SpinScout (spinscout.org/streamers/weekly-report) · Open data under CC BY 4.0</text>
+</svg>

@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="800" viewBox="0 0 800 800">
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#3b66ff"/>
+      <stop offset="100%" stop-color="#2244cf"/>
+    </linearGradient>
+    <radialGradient id="glow" cx="30%" cy="22%" r="70%">
+      <stop offset="0%" stop-color="#ffffff" stop-opacity="0.18"/>
+      <stop offset="100%" stop-color="#ffffff" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <!-- Full-bleed square so GitHub's circular/rounded-square crop always fills cleanly -->
+  <rect width="800" height="800" fill="url(#bg)"/>
+  <rect width="800" height="800" fill="url(#glow)"/>
+
+  <!-- SpinScout LogoMark (exact geometry from apps/web/components/Logo.tsx), optically centered for circular & square crops -->
+  <g transform="translate(186, 153) scale(19)">
+    <g fill="#ffffff" opacity="0.45">
+      <rect x="2.5" y="15" width="4" height="6" rx="1.2"/>
+      <rect x="9" y="12" width="4" height="9" rx="1.2"/>
+      <rect x="15.5" y="8.5" width="4" height="12.5" rx="1.2"/>
+    </g>
+    <g fill="none" stroke="#ffffff" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+      <polyline points="3.5 14 11 9.5 20 5"/>
+      <polyline points="15.5 5 20 5 20 9.5"/>
+    </g>
+  </g>
+</svg>

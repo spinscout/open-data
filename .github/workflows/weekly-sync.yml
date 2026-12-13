@@ -1,0 +1,76 @@
+name: weekly-sync
+
+on:
+  schedule:
+    # Every Monday at 08:00 UTC (after the Sunday ISO week closes).
+    - cron: "0 8 * * 1"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  sync:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 20
+
+      - name: Sync SpinScout CSV datasets, README, charts & outreach copy
+        run: node scripts/sync.mjs
+
+      - name: Render 2x PNG charts from SVGs (for Reddit / X / Press)
+        run: |
+          sudo apt-get update -qq && sudo apt-get install -y -qq librsvg2-bin
+          rsvg-convert -w 2400 charts/kick-weekly-overview.svg -o charts/kick-weekly-overview.png
+          rsvg-convert -w 2400 charts/provider-rtp-comparison.svg -o charts/provider-rtp-comparison.png
+
+      - name: Commit and push updated data
+        run: |
+          git config user.name "SpinScout Data Bot"
+          git config user.email "feedback@spinscout.org"
+          git add data/ charts/ outreach/ README.md
+          if git diff --cached --quiet; then
+            echo "No changes to commit."
+            exit 0
+          fi
+          WEEK=$(date -u +%Y-%m-%d)
+          git commit -m "data: weekly SpinScout open dataset sync (${WEEK})"
+          git push
+
+      - name: Mirror to Kaggle Datasets (optional — runs when KAGGLE_USERNAME & KAGGLE_KEY secrets are set)
+        if: ${{ secrets.KAGGLE_USERNAME != '' && secrets.KAGGLE_KEY != '' }}
+        env:
+          KAGGLE_USERNAME: ${{ secrets.KAGGLE_USERNAME }}
+          KAGGLE_KEY: ${{ secrets.KAGGLE_KEY }}
+        run: |
+          pip install -q kaggle
+          mkdir -p /tmp/kaggle-pkg
+          cp data/kick-weekly-latest.csv data/slots-rtp.csv README.md dataset-metadata.json /tmp/kaggle-pkg/
+          sed -i "s|REPLACE_WITH_KAGGLE_USERNAME|${KAGGLE_USERNAME}|g" /tmp/kaggle-pkg/dataset-metadata.json
+          kaggle datasets version -p /tmp/kaggle-pkg -m "Weekly SpinScout sync $(date -u +%Y-%m-%d)" --dir-mode zip \
+            || kaggle datasets create -p /tmp/kaggle-pkg --dir-mode zip -u
+
+      - name: Mirror to Hugging Face Datasets (optional — runs when HF_TOKEN & HF_DATASET_REPO secrets are set)
+        if: ${{ secrets.HF_TOKEN != '' && vars.HF_DATASET_REPO != '' }}
+        env:
+          HF_TOKEN: ${{ secrets.HF_TOKEN }}
+          HF_DATASET_REPO: ${{ vars.HF_DATASET_REPO }}
+        run: |
+          pip install -q huggingface_hub
+          python3 - <<'PY'
+          import os
+          from huggingface_hub import HfApi
+          api = HfApi(token=os.environ["HF_TOKEN"])
+          repo_id = os.environ["HF_DATASET_REPO"]
+          api.create_repo(repo_id=repo_id, repo_type="dataset", exist_ok=True)
+          for src, dst in [
+              ("README.md", "README.md"),
+              ("data/kick-weekly-latest.csv", "data/kick-weekly-latest.csv"),
+              ("data/slots-rtp.csv", "data/slots-rtp.csv"),
+          ]:
+              api.upload_file(path_or_fileobj=src, path_in_repo=dst, repo_id=repo_id, repo_type="dataset")
+          PY
