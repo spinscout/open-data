@@ -1,16 +1,16 @@
-# Press Pitch (2026-12-06 – 2026-12-12)
+# Press Pitch (2026-12-07 – 2026-12-13)
 
 **Targets:** iGB (iGamingBusiness), SBC News, CasinoBeats, NEXT.io, Gambling Insider, Esports Insider, Dexerto
 
-**Subject:** Data: Kick slot streaming share (2026-12-06–2026-12-12) — Stake 811 vs Roobet 167 streamers
+**Subject:** Data: Kick slot streaming share (2026-12-07–2026-12-13) — Stake 823 vs Roobet 163 streamers
 
 Hi [Name],
 
-Sharing our weekly dataset tracking live Kick slot streams (hourly visual game + casino recognition) for 2026-12-06–2026-12-12:
+Sharing our weekly dataset tracking live Kick slot streams (hourly visual game + casino recognition) for 2026-12-07–2026-12-13:
 
-- **Casinos on stream:** Stake appeared on **811** distinct streamers' channels (64,879 sightings), ahead of Roobet (167), Rainbet (148), and Shuffle (94).
-- **Studios:** Pragmatic Play led with **1,148** streamers across 289 titles, followed by Hacksaw Gaming (537 across 111 titles) and Nolimit City (206).
-- **Top games:** Gates of Olympus (265 streamers, 43,114 peak viewers), Sweet Bonanza (198), and Wanted Dead or a Wild (118).
+- **Casinos on stream:** Stake appeared on **823** distinct streamers' channels (64,315 sightings), ahead of Roobet (163), Rainbet (144), and Shuffle (92).
+- **Studios:** Pragmatic Play led with **1,153** streamers across 293 titles, followed by Hacksaw Gaming (542 across 112 titles) and Nolimit City (197).
+- **Top games:** Gates of Olympus (253 streamers, 43,114 peak viewers), Sweet Bonanza (199), and Wanted Dead or a Wild (126).
 
 Full report + open CC BY 4.0 CSV + chart are free to cite with attribution:
 - Report: https://spinscout.org/streamers/weekly-report

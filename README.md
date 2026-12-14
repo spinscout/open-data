@@ -19,67 +19,67 @@ language:
 
 # SpinScout Open Data — Kick Slot Streaming & Verified Slot RTPs
 
-> **Updated:** 2026-12-13 · **Latest Kick week:** 2026-12-06 to 2026-12-12 · **Licence:** [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)  
+> **Updated:** 2026-12-14 · **Latest Kick week:** 2026-12-07 to 2026-12-13 · **Licence:** [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)  
 > **Live web reports:** [Weekly Kick Report](https://spinscout.org/streamers/weekly-report) · [Open Data Hub](https://spinscout.org/data) · [Methodology](https://spinscout.org/methodology)
 
 Machine-readable, weekly-updated datasets collected by **[SpinScout](https://spinscout.org)** from hourly visual recognition of live Kick slot streams and direct verification of game providers' official RTP pages.
 
-## Key findings (2026-12-06 – 2026-12-12)
+## Key findings (2026-12-07 – 2026-12-13)
 
-- **Most-streamed slot:** **Gates of Olympus** (Pragmatic Play) — seen on **265** distinct Kick streamers' screens (334 hourly sightings, peak 43,114 concurrent viewers).
+- **Most-streamed slot:** **Gates of Olympus** (Pragmatic Play) — seen on **253** distinct Kick streamers' screens (325 hourly sightings, peak 43,114 concurrent viewers).
 - **Highest single-slot peak audience:** **Sweet Rush Bonanza** (Pragmatic Play) reached **43,922** live viewers.
-- **Top casinos on stream:** **Stake** (811 streamers, 64,879 sightings) vs **Roobet** (167 streamers) and **Rainbet** (148 streamers).
-- **Top game studios on Kick:** **Pragmatic Play** (1,148 streamers across 289 titles) and **Hacksaw Gaming** (537 streamers across 111 titles).
+- **Top casinos on stream:** **Stake** (823 streamers, 64,315 sightings) vs **Roobet** (163 streamers) and **Rainbet** (144 streamers).
+- **Top game studios on Kick:** **Pragmatic Play** (1,153 streamers across 293 titles) and **Hacksaw Gaming** (542 streamers across 112 titles).
 - **Verified slot RTP benchmark:** Across **2,583** slots verified directly on providers' own game pages, **13.2%** (342 titles) are published below 96% RTP. Highest studio average: **1spin4win** (97.15%); lowest among 10+ game studios: **Yggdrasil Gaming** (95.82%).
 
 ![Kick Weekly Slot & Casino Rankings](charts/kick-weekly-overview.svg)
 
-## Latest weekly rankings (2026-12-06 – 2026-12-12)
+## Latest weekly rankings (2026-12-07 – 2026-12-13)
 
 ### Top 10 slots on Kick
 
 | # | Slot | Provider | Distinct streamers | Sightings | Peak viewers |
 |---:|---|---|---:|---:|---:|
-| 1 | [Gates of Olympus](https://spinscout.org/slots/gates-of-olympus) | Pragmatic Play | 265 | 334 | 43,114 |
-| 2 | [Sweet Bonanza](https://spinscout.org/slots/sweet-bonanza) | Pragmatic Play | 198 | 302 | 7,825 |
-| 3 | [Wanted Dead or a Wild](https://spinscout.org/slots/wanted-dead-or-a-wild) | Hacksaw Gaming | 118 | 135 | 9,973 |
-| 4 | [Big Bass Bonanza](https://spinscout.org/slots/big-bass-bonanza) | Pragmatic Play | 99 | 111 | 4,891 |
-| 5 | [Sweet Bonanza Xmas](https://spinscout.org/slots/sweet-bonanza-xmas) | Pragmatic Play | 90 | 127 | 5,952 |
-| 6 | [Duck Hunters](https://spinscout.org/slots/duck-hunters) | Nolimit City | 67 | 76 | 2,367 |
-| 7 | [Sugar Rush 1000](https://spinscout.org/slots/sugar-rush-1000) | Pragmatic Play | 66 | 82 | 7,419 |
-| 8 | [The Dog House Megaways](https://spinscout.org/slots/the-dog-house-megaways) | Pragmatic Play | 65 | 77 | 23,181 |
-| 9 | [Le Bandit](https://spinscout.org/slots/le-bandit) | Hacksaw Gaming | 62 | 66 | 6,548 |
-| 10 | [Zeus vs Hades: Gods of War](https://spinscout.org/slots/zeus-vs-hades--gods-of-war) | Pragmatic Play | 52 | 63 | 14,977 |
+| 1 | [Gates of Olympus](https://spinscout.org/slots/gates-of-olympus) | Pragmatic Play | 253 | 325 | 43,114 |
+| 2 | [Sweet Bonanza](https://spinscout.org/slots/sweet-bonanza) | Pragmatic Play | 199 | 315 | 7,825 |
+| 3 | [Wanted Dead or a Wild](https://spinscout.org/slots/wanted-dead-or-a-wild) | Hacksaw Gaming | 126 | 146 | 9,973 |
+| 4 | [Big Bass Bonanza](https://spinscout.org/slots/big-bass-bonanza) | Pragmatic Play | 109 | 123 | 4,891 |
+| 5 | [Sweet Bonanza Xmas](https://spinscout.org/slots/sweet-bonanza-xmas) | Pragmatic Play | 93 | 139 | 5,964 |
+| 6 | [The Dog House Megaways](https://spinscout.org/slots/the-dog-house-megaways) | Pragmatic Play | 68 | 84 | 23,181 |
+| 7 | [Sugar Rush 1000](https://spinscout.org/slots/sugar-rush-1000) | Pragmatic Play | 62 | 74 | 7,419 |
+| 8 | [Duck Hunters](https://spinscout.org/slots/duck-hunters) | Nolimit City | 56 | 68 | 2,367 |
+| 9 | [Sweet Bonanza 1000](https://spinscout.org/slots/sweet-bonanza-1000) | Pragmatic Play | 50 | 67 | 30,162 |
+| 10 | [Le Bandit](https://spinscout.org/slots/le-bandit) | Hacksaw Gaming | 50 | 58 | 2,977 |
 
 ### Top 10 casinos seen on Kick streams
 
 | # | Casino | Distinct streamers | Sightings |
 |---:|---|---:|---:|
-| 1 | [Stake](https://spinscout.org/casinos/stake) | 811 | 64,879 |
-| 2 | [Roobet](https://spinscout.org/casinos/roobet) | 167 | 12,633 |
-| 3 | [Rainbet](https://spinscout.org/casinos/rainbet) | 148 | 11,178 |
-| 4 | [Shuffle](https://spinscout.org/casinos/shuffle) | 94 | 7,805 |
-| 5 | [Gamba](https://spinscout.org/casinos/gamba) | 83 | 6,014 |
-| 6 | [1xBet](https://spinscout.org/casinos/1xbet) | 58 | 1,345 |
-| 7 | [BC Game](https://spinscout.org/casinos/bc-game) | 41 | 1,378 |
-| 8 | [Gamdom](https://spinscout.org/casinos/gamdom) | 39 | 1,914 |
-| 9 | 1WIN | 36 | 78 |
-| 10 | [Vavada](https://spinscout.org/casinos/vavada) | 31 | 676 |
+| 1 | [Stake](https://spinscout.org/casinos/stake) | 823 | 64,315 |
+| 2 | [Roobet](https://spinscout.org/casinos/roobet) | 163 | 12,299 |
+| 3 | [Rainbet](https://spinscout.org/casinos/rainbet) | 144 | 10,714 |
+| 4 | [Shuffle](https://spinscout.org/casinos/shuffle) | 92 | 7,506 |
+| 5 | [Gamba](https://spinscout.org/casinos/gamba) | 84 | 5,941 |
+| 6 | [1xBet](https://spinscout.org/casinos/1xbet) | 59 | 1,304 |
+| 7 | [Gamdom](https://spinscout.org/casinos/gamdom) | 41 | 2,109 |
+| 8 | [BC Game](https://spinscout.org/casinos/bc-game) | 37 | 1,359 |
+| 9 | 1WIN | 34 | 72 |
+| 10 | [Vavada](https://spinscout.org/casinos/vavada) | 32 | 491 |
 
 ### Top game providers on Kick
 
 | # | Studio | Distinct streamers | Distinct slots played |
 |---:|---|---:|---:|
-| 1 | Pragmatic Play | 1,148 | 289 |
-| 2 | Hacksaw Gaming | 537 | 111 |
-| 3 | Nolimit City | 206 | 47 |
-| 4 | BGaming | 119 | 59 |
-| 5 | Evolution | 63 | 20 |
-| 6 | Endorphina | 61 | 32 |
-| 7 | PG Soft (Pocket Games Soft) | 55 | 40 |
-| 8 | Belatra Games | 46 | 18 |
-| 9 | Backseat Gaming | 40 | 15 |
-| 10 | Play'n GO | 32 | 24 |
+| 1 | Pragmatic Play | 1,153 | 293 |
+| 2 | Hacksaw Gaming | 542 | 112 |
+| 3 | Nolimit City | 197 | 50 |
+| 4 | BGaming | 121 | 59 |
+| 5 | Endorphina | 61 | 36 |
+| 6 | Evolution | 57 | 20 |
+| 7 | PG Soft (Pocket Games Soft) | 53 | 38 |
+| 8 | Belatra Games | 52 | 17 |
+| 9 | Backseat Gaming | 37 | 14 |
+| 10 | Play'n GO | 31 | 28 |
 
 ## Provider-published RTP by studio (2,583 verified slots)
 
@@ -102,7 +102,7 @@ Machine-readable, weekly-updated datasets collected by **[SpinScout](https://spi
 ## Files in this repository
 
 - `data/kick-weekly-latest.csv` — latest 7-day Kick slot, casino & provider rankings (updated weekly; live hourly feed at `https://spinscout.org/datasets/kick-weekly.csv`).
-- `data/weekly/` — archived weekly snapshots (`kick-weekly-2026-12-12.csv`).
+- `data/weekly/` — archived weekly snapshots (`kick-weekly-2026-12-13.csv`, `kick-weekly-2026-12-12.csv`).
 - `data/slots-rtp.csv` — 2,583 slots with RTP read directly from each game provider's official page + check date (live feed at `https://spinscout.org/datasets/slots-rtp.csv`).
 - `charts/` — auto-generated SVG charts (`kick-weekly-overview.svg`, `provider-rtp-comparison.svg`).
 
