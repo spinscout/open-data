@@ -23,7 +23,7 @@ language:
 [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25190503.svg)](https://doi.org/10.5281/zenodo.25190503)
 
 > **Updated:** 2026-12-14 · **Latest week:** 2026-12-07 to 2026-12-13 · **Licence:** [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)  
-> **Live web reports:** [Weekly Streamers Report](https://spinscout.org/streamers/weekly-report) · [Open Data Hub](https://spinscout.org/data) · [Methodology](https://spinscout.org/methodology) · [Kaggle Mirror](https://www.kaggle.com/datasets/spinscout/spinscout-kick-slots-rtp) · [Zenodo DOI](https://doi.org/10.5281/zenodo.25190503)
+> **Live web reports:** [Weekly Streamers Report](https://spinscout.org/streamers/weekly-report) · [Open Data Hub](https://spinscout.org/data) · [Methodology](https://spinscout.org/methodology) · [Kaggle](https://www.kaggle.com/datasets/spinscout/spinscout-kick-slots-rtp) · [Hugging Face](https://huggingface.co/datasets/spinscout/spinscout-open-data) · [Zenodo DOI](https://doi.org/10.5281/zenodo.25190503)
 
 Machine-readable, weekly-updated datasets collected by **[SpinScout](https://spinscout.org)** from hourly visual recognition of live **Kick & YouTube** slot streams and direct verification of game providers' official RTP pages.
 
