@@ -349,8 +349,10 @@ language:
 
 # SpinScout Open Data — Kick & YouTube Slot Streaming + Verified Slot RTPs
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25190503.svg)](https://doi.org/10.5281/zenodo.25190503)
+
 > **Updated:** ${updatedDay} · **Latest week:** ${weekFrom} to ${weekTo} · **Licence:** [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)  
-> **Live web reports:** [Weekly Streamers Report](${SITE}/streamers/weekly-report) · [Open Data Hub](${SITE}/data) · [Methodology](${SITE}/methodology) · [Kaggle Mirror](https://www.kaggle.com/datasets/spinscout/spinscout-kick-slots-rtp)
+> **Live web reports:** [Weekly Streamers Report](${SITE}/streamers/weekly-report) · [Open Data Hub](${SITE}/data) · [Methodology](${SITE}/methodology) · [Kaggle Mirror](https://www.kaggle.com/datasets/spinscout/spinscout-kick-slots-rtp) · [Zenodo DOI](https://doi.org/10.5281/zenodo.25190503)
 
 Machine-readable, weekly-updated datasets collected by **[SpinScout](${SITE})** from hourly visual recognition of live **Kick & YouTube** slot streams and direct verification of game providers' official RTP pages.
 
@@ -438,9 +440,10 @@ Source: [SpinScout Open Data](${SITE}/data) — Kick & YouTube slot streaming + 
   author       = {{SpinScout}},
   title        = {Kick and YouTube Slot Streaming and Provider-Verified Slot RTP Open Dataset},
   year         = {${updatedDay.slice(0, 4)}},
-  publisher    = {SpinScout},
-  url          = {${SITE}/data},
-  note         = {Weekly streamers report: ${SITE}/streamers/weekly-report}
+  publisher    = {Zenodo / SpinScout},
+  doi          = {10.5281/zenodo.25190503},
+  url          = {https://doi.org/10.5281/zenodo.25190503},
+  note         = {Live open data portal: ${SITE}/data}
 }
 \`\`\`
 `;
