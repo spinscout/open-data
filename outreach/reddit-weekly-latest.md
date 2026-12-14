@@ -14,11 +14,11 @@ We run hourly checks on live Kick slot streams and recognise the game and casino
 - **Sweet Bonanza Xmas** (Pragmatic Play) — 93 streamers (peak 5,964 viewers)
 
 **Casinos seen most on stream:**
-- **Stake** — 823 streamers (64,433 sightings)
+- **Stake** — 823 streamers (64,435 sightings)
 - **Roobet** — 163 streamers (12,299 sightings)
 - **Rainbet** — 144 streamers (10,714 sightings)
-- **Shuffle** — 92 streamers (7,589 sightings)
-- **Gamba** — 84 streamers (6,023 sightings)
+- **Shuffle** — 92 streamers (7,591 sightings)
+- **Gamba** — 84 streamers (6,025 sightings)
 
 **Studios dominating Kick streams:**
 - **Pragmatic Play** — 1,153 streamers across 293 different titles

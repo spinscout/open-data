@@ -12,7 +12,7 @@ Thread with casino & studio shares 👇
 **Tweet 2:**
 Casinos seen most on Kick slot streams this week:
 
-1. Stake — 823 streamers (64,433 sightings)
+1. Stake — 823 streamers (64,435 sightings)
 2. Roobet — 163
 3. Rainbet — 144
 4. Shuffle — 92
