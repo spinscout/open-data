@@ -81,7 +81,7 @@
   
         <g transform="translate(630, 152)">
           <text x="0" y="14" fill="#e2e8f0" font-size="14" font-weight="600">Stake</text>
-          <text x="460" y="14" text-anchor="end" fill="#94a3b8" font-size="12">64,435 sightings</text>
+          <text x="460" y="14" text-anchor="end" fill="#94a3b8" font-size="12">64,451 sightings</text>
           <rect x="0" y="22" width="460" height="18" rx="6" fill="#1e293b" />
           <rect x="0" y="22" width="460" height="18" rx="6" fill="url(#barGold)" />
           <text x="470" y="36" fill="#f8fafc" font-size="13" font-weight="700">823</text>
@@ -102,14 +102,14 @@
         </g>
         <g transform="translate(630, 314)">
           <text x="0" y="14" fill="#e2e8f0" font-size="14" font-weight="600">Shuffle</text>
-          <text x="460" y="14" text-anchor="end" fill="#94a3b8" font-size="12">7,591 sightings</text>
+          <text x="460" y="14" text-anchor="end" fill="#94a3b8" font-size="12">7,607 sightings</text>
           <rect x="0" y="22" width="460" height="18" rx="6" fill="#1e293b" />
           <rect x="0" y="22" width="51" height="18" rx="6" fill="url(#barGold)" />
           <text x="61" y="36" fill="#f8fafc" font-size="13" font-weight="700">92</text>
         </g>
         <g transform="translate(630, 368)">
           <text x="0" y="14" fill="#e2e8f0" font-size="14" font-weight="600">Gamba</text>
-          <text x="460" y="14" text-anchor="end" fill="#94a3b8" font-size="12">6,025 sightings</text>
+          <text x="460" y="14" text-anchor="end" fill="#94a3b8" font-size="12">6,037 sightings</text>
           <rect x="0" y="22" width="460" height="18" rx="6" fill="#1e293b" />
           <rect x="0" y="22" width="47" height="18" rx="6" fill="url(#barGold)" />
           <text x="57" y="36" fill="#f8fafc" font-size="13" font-weight="700">84</text>

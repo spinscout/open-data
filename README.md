@@ -31,7 +31,7 @@ Machine-readable, weekly-updated datasets collected by **[SpinScout](https://spi
 
 - **Most-streamed slot:** **Gates of Olympus** (Pragmatic Play) — seen on **253** distinct live streamers' screens (325 hourly sightings, peak 43,114 concurrent viewers).
 - **Highest single-slot peak audience:** **Sweet Rush Bonanza** (Pragmatic Play) reached **43,922** live viewers.
-- **Top casinos on stream:** **Stake** (823 streamers, 64,435 sightings) vs **Roobet** (163 streamers) and **Rainbet** (144 streamers).
+- **Top casinos on stream:** **Stake** (823 streamers, 64,451 sightings) vs **Roobet** (163 streamers) and **Rainbet** (144 streamers).
 - **Top game studios on stream:** **Pragmatic Play** (1,153 streamers across 293 titles) and **Hacksaw Gaming** (542 streamers across 112 titles).
 - **Verified slot RTP benchmark:** Across **2,583** slots verified directly on providers' own game pages, **13.2%** (342 titles) are published below 96% RTP. Highest studio average: **1spin4win** (97.15%); lowest among 10+ game studios: **Yggdrasil Gaming** (95.82%).
 
@@ -58,11 +58,11 @@ Machine-readable, weekly-updated datasets collected by **[SpinScout](https://spi
 
 | # | Casino | Distinct streamers | Sightings |
 |---:|---|---:|---:|
-| 1 | [Stake](https://spinscout.org/casinos/stake) | 823 | 64,435 |
+| 1 | [Stake](https://spinscout.org/casinos/stake) | 823 | 64,451 |
 | 2 | [Roobet](https://spinscout.org/casinos/roobet) | 163 | 12,299 |
 | 3 | [Rainbet](https://spinscout.org/casinos/rainbet) | 144 | 10,714 |
-| 4 | [Shuffle](https://spinscout.org/casinos/shuffle) | 92 | 7,591 |
-| 5 | [Gamba](https://spinscout.org/casinos/gamba) | 84 | 6,025 |
+| 4 | [Shuffle](https://spinscout.org/casinos/shuffle) | 92 | 7,607 |
+| 5 | [Gamba](https://spinscout.org/casinos/gamba) | 84 | 6,037 |
 | 6 | [1xBet](https://spinscout.org/casinos/1xbet) | 59 | 1,304 |
 | 7 | [Gamdom](https://spinscout.org/casinos/gamdom) | 41 | 2,109 |
 | 8 | [BC Game](https://spinscout.org/casinos/bc-game) | 37 | 1,359 |
