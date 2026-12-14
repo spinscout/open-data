@@ -295,7 +295,6 @@ async function main() {
 
   await fs.mkdir(path.join(ROOT, "data/weekly"), { recursive: true });
   await fs.mkdir(path.join(ROOT, "charts"), { recursive: true });
-  await fs.mkdir(path.join(ROOT, "outreach"), { recursive: true });
 
   // Write CSVs (latest + immutable weekly snapshot + RTP table)
   await Promise.all([
@@ -448,122 +447,7 @@ Source: [SpinScout Open Data](${SITE}/data) — Kick & YouTube slot streaming + 
 \`\`\`
 `;
 
-  // Fresh, ready-to-publish outreach drafts (zero affiliate links!)
-  const redditWeekly = `# Reddit Weekly Data Post (${weekFrom} – ${weekTo})
-
-**Suggested subreddits:** r/Kick, r/KickStreaming, r/slots (check self-promo rules first — no affiliate links!)
-
-**Title:** What Kick slot streamers actually played this week (${weekFrom} – ${weekTo}, automated hourly tracking)
-
-We run hourly checks on live Kick slot streams and recognise the game and casino on screen. Here's the breakdown for **${weekFrom} to ${weekTo}** (counting each streamer once per slot/casino/studio):
-
-**Top slots by distinct streamers:**
-${slots
-  .slice(0, 5)
-  .map((s) => `- **${s.name}** (${s.provider}) — ${fmt(s.streamers)} streamers (peak ${fmt(s.peak)} viewers)`)
-  .join("\n")}
-
-**Casinos seen most on stream:**
-${casinos
-  .slice(0, 5)
-  .map((c) => `- **${c.name}** — ${fmt(c.streamers)} streamers (${fmt(c.sightings)} sightings)`)
-  .join("\n")}
-
-**Studios dominating Kick streams:**
-${providers
-  .slice(0, 5)
-  .map((p) => `- **${p.name}** — ${fmt(p.streamers)} streamers across ${fmt(p.slots)} different titles`)
-  .join("\n")}
-
-Highest single-slot live audience this week: **${peakSlot.name}** with **${fmt(peakSlot.peak)}** viewers.
-
-**Method:** one check per hour on live Kick slot streams; a streamer counts once per slot/casino per week regardless of airtime. Full interactive table & free CC BY 4.0 CSV: ${SITE}/streamers/weekly-report
-
-Happy to pull a breakdown for any specific provider or game in the comments.
-`;
-
-  const redditRtp = `# Reddit r/dataisbeautiful Post — Provider-Published Slot RTPs
-
-**Image to attach:** \`charts/provider-rtp-comparison.png\` (converted from \`charts/provider-rtp-comparison.svg\`)
-
-**Title:** [OC] Provider-published Return-to-Player (RTP) across ${fmt(rtpRows.length)} online slots by studio
-
-**Top-level comment (required by r/dataisbeautiful Rule 3):**
-- **Data source:** Official game pages published by each slot studio, compiled into an open CC BY 4.0 CSV dataset at ${SITE}/data (direct CSV: ${SITE}/datasets/slots-rtp.csv).
-- **Tool:** Custom SVG visualization generated via Node.js from the open dataset.
-- **Key observations:**
-  - Across ${fmt(rtpRows.length)} verified slots, **${totalBelow96Pct}%** (${fmt(totalBelow96)} games) have a published default RTP below the classic 96% benchmark.
-  - Among studios with 10+ verified games, **${highestRtpStudio?.provider ?? "—"}** has the highest mean RTP (**${highestRtpStudio ? highestRtpStudio.avg.toFixed(2) : "—"}%**, median ${highestRtpStudio ? highestRtpStudio.median.toFixed(2) : "—"}%), while **${lowestRtpStudio?.provider ?? "—"}** has the lowest (**${lowestRtpStudio ? lowestRtpStudio.avg.toFixed(2) : "—"}%**).
-  - Note: many studios ship multiple RTP configurations per title, and individual casinos can choose lower tiers — these numbers reflect the studio's published page figure.
-`;
-
-  const pressPitch = `# Press Pitch (${weekFrom} – ${weekTo})
-
-**Targets:** iGB (iGamingBusiness), SBC News, CasinoBeats, NEXT.io, Gambling Insider, Esports Insider, Dexerto
-
-**Subject:** Data: Kick slot streaming share (${weekFrom}–${weekTo}) — ${topCasino.name} ${fmt(topCasino.streamers)} vs ${secondCasino.name} ${fmt(secondCasino.streamers)} streamers
-
-Hi [Name],
-
-Sharing our weekly dataset tracking live Kick slot streams (hourly visual game + casino recognition) for ${weekFrom}–${weekTo}:
-
-- **Casinos on stream:** ${topCasino.name} appeared on **${fmt(topCasino.streamers)}** distinct streamers' channels (${fmt(topCasino.sightings)} sightings), ahead of ${secondCasino.name} (${fmt(secondCasino.streamers)}), ${casinos[2]?.name ?? "—"} (${fmt(casinos[2]?.streamers ?? 0)}), and ${casinos[3]?.name ?? "—"} (${fmt(casinos[3]?.streamers ?? 0)}).
-- **Studios:** ${topProvider.name} led with **${fmt(topProvider.streamers)}** streamers across ${fmt(topProvider.slots)} titles, followed by ${secondProvider.name} (${fmt(secondProvider.streamers)} across ${fmt(secondProvider.slots)} titles) and ${providers[2]?.name ?? "—"} (${fmt(providers[2]?.streamers ?? 0)}).
-- **Top games:** ${topSlot.name} (${fmt(topSlot.streamers)} streamers, ${fmt(topSlot.peak)} peak viewers), ${slots[1]?.name ?? "—"} (${fmt(slots[1]?.streamers ?? 0)}), and ${slots[2]?.name ?? "—"} (${fmt(slots[2]?.streamers ?? 0)}).
-
-Full report + open CC BY 4.0 CSV + chart are free to cite with attribution:
-- Report: ${SITE}/streamers/weekly-report
-- Open RTP & licence dataset (${fmt(rtpRows.length)} verified slots): ${SITE}/data
-
-Happy to pull a custom cut for a specific studio, operator, or market if useful for a story.
-
-— SpinScout (feedback@spinscout.org)
-`;
-
-  const xThread = `# X / Twitter Weekly Data Thread (${weekFrom} – ${weekTo})
-
-**Tweet 1 (attach charts/kick-weekly-overview.png):**
-What Kick slot streamers ACTUALLY played this week (${weekFrom} – ${weekTo}) — from hourly stream recognition across 2,000+ channels:
-
-1. ${topSlot.name} (${topSlot.provider}) — ${fmt(topSlot.streamers)} streamers
-2. ${slots[1]?.name} (${slots[1]?.provider}) — ${fmt(slots[1]?.streamers)}
-3. ${slots[2]?.name} (${slots[2]?.provider}) — ${fmt(slots[2]?.streamers)}
-
-Thread with casino & studio shares 👇
-
-**Tweet 2:**
-Casinos seen most on Kick slot streams this week:
-
-1. ${topCasino.name} — ${fmt(topCasino.streamers)} streamers (${fmt(topCasino.sightings)} sightings)
-2. ${secondCasino.name} — ${fmt(secondCasino.streamers)}
-3. ${casinos[2]?.name} — ${fmt(casinos[2]?.streamers)}
-4. ${casinos[3]?.name} — ${fmt(casinos[3]?.streamers)}
-5. ${casinos[4]?.name} — ${fmt(casinos[4]?.streamers)}
-
-**Tweet 3:**
-Studio dominance on Kick streams:
-
-- ${topProvider.name}: ${fmt(topProvider.streamers)} streamers across ${fmt(topProvider.slots)} slots
-- ${secondProvider.name}: ${fmt(secondProvider.streamers)} streamers across ${fmt(secondProvider.slots)} slots
-- ${providers[2]?.name}: ${fmt(providers[2]?.streamers)} streamers across ${fmt(providers[2]?.slots)} slots
-
-Peak single-slot audience: ${peakSlot.name} (${fmt(peakSlot.peak)} viewers).
-
-**Tweet 4:**
-Full weekly report, methodology & free CC BY 4.0 CSV download (no signup):
-${SITE}/streamers/weekly-report
-
-Open dataset of ${fmt(rtpRows.length)} provider-verified slot RTPs:
-${SITE}/data
-`;
-
-  await Promise.all([
-    fs.writeFile(path.join(ROOT, "README.md"), readme, "utf8"),
-    fs.writeFile(path.join(ROOT, "outreach/reddit-weekly-latest.md"), redditWeekly, "utf8"),
-    fs.writeFile(path.join(ROOT, "outreach/reddit-dataisbeautiful-rtp.md"), redditRtp, "utf8"),
-    fs.writeFile(path.join(ROOT, "outreach/press-pitch-latest.md"), pressPitch, "utf8"),
-    fs.writeFile(path.join(ROOT, "outreach/x-thread-latest.md"), xThread, "utf8"),
-  ]);
+  await fs.writeFile(path.join(ROOT, "README.md"), readme, "utf8");
 
   console.log(
     `Synced SpinScout Open Data (${weekFrom}..${weekTo}): ${slots.length} slots, ${casinos.length} casinos, ${providers.length} providers, ${rtpRows.length} verified RTPs.`,

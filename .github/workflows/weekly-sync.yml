@@ -25,10 +25,10 @@ jobs:
         with:
           node-version: 20
 
-      - name: Sync SpinScout CSV datasets, README, charts & outreach copy
+      - name: Sync SpinScout CSV datasets, README & charts
         run: node scripts/sync.mjs
 
-      - name: Render 2x PNG charts from SVGs (for Reddit / X / Press)
+      - name: Render 2x PNG charts from SVGs
         run: |
           sudo apt-get update -qq && sudo apt-get install -y -qq librsvg2-bin
           rsvg-convert -w 2400 charts/kick-weekly-overview.svg -o charts/kick-weekly-overview.png
@@ -38,7 +38,7 @@ jobs:
         run: |
           git config user.name "SpinScout Data Bot"
           git config user.email "feedback@spinscout.org"
-          git add data/ charts/ outreach/ README.md
+          git add data/ charts/ README.md
           if git diff --cached --quiet; then
             echo "No changes to commit."
             exit 0
@@ -93,33 +93,6 @@ jobs:
           ]:
               api.upload_file(path_or_fileobj=src, path_in_repo=dst, repo_id=repo_id, repo_type="dataset")
           PY
-
-      - name: Publish weekly digest to Dev.to (runs when DEVTO_API_KEY is set)
-        env:
-          DEVTO_API_KEY: ${{ secrets.DEVTO_API_KEY }}
-        run: node scripts/publish-devto.mjs
-
-      - name: Publish weekly chart to Bluesky (runs when BSKY_HANDLE & BSKY_APP_PASSWORD are set)
-        env:
-          BSKY_HANDLE: ${{ secrets.BSKY_HANDLE }}
-          BSKY_APP_PASSWORD: ${{ secrets.BSKY_APP_PASSWORD }}
-        run: node scripts/publish-bluesky.mjs
-
-      - name: Publish weekly chart to X (runs when X API secrets are set)
-        env:
-          X_API_KEY: ${{ secrets.X_API_KEY }}
-          X_API_SECRET: ${{ secrets.X_API_SECRET }}
-          X_ACCESS_TOKEN: ${{ secrets.X_ACCESS_TOKEN }}
-          X_ACCESS_SECRET: ${{ secrets.X_ACCESS_SECRET }}
-        run: |
-          node scripts/publish-x.mjs
-          if [ -f data/.social-state.json ] && ! git diff --quiet -- data/.social-state.json || git ls-files --others --exclude-standard data/.social-state.json | grep -q .; then
-            git config user.name "SpinScout Data Bot"
-            git config user.email "feedback@spinscout.org"
-            git add data/.social-state.json
-            git commit -m "chore(social): record published X week state"
-            git push
-          fi
 
       - name: Cut monthly GitHub Release for Zenodo DOI archiving (once per YYYY.MM)
         env:
