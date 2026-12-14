@@ -5,6 +5,12 @@ on:
     # Every Monday at 08:00 UTC (after the Sunday ISO week closes).
     - cron: "0 8 * * 1"
   workflow_dispatch:
+    inputs:
+      publish_notebook:
+        description: "Also push/re-run the public Kaggle EDA starter notebook"
+        required: false
+        type: boolean
+        default: false
 
 permissions:
   contents: write
@@ -58,6 +64,9 @@ jobs:
           kaggle datasets version -p /tmp/kaggle-pkg -m "Weekly SpinScout sync $(date -u +%Y-%m-%d)" --dir-mode zip \
             || kaggle datasets create -p /tmp/kaggle-pkg --dir-mode zip -u
           kaggle datasets metadata "${KAGGLE_USERNAME}/spinscout-kick-slots-rtp" --update -p /tmp/kaggle-pkg || true
+          if [ "${{ inputs.publish_notebook }}" = "true" ]; then
+            kaggle kernels push -p notebooks
+          fi
 
       - name: Mirror to Hugging Face Datasets (runs when HF_TOKEN & HF_DATASET_REPO are set)
         env:

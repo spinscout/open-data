@@ -25,12 +25,12 @@
           {
             "name": "week_from",
             "description": "Start date (YYYY-MM-DD, UTC) of the 7-day observation window.",
-            "type": "date"
+            "type": "datetime"
           },
           {
             "name": "week_to",
             "description": "End date (YYYY-MM-DD, UTC) of the 7-day observation window.",
-            "type": "date"
+            "type": "datetime"
           },
           {
             "name": "type",
@@ -103,7 +103,7 @@
           {
             "name": "checked_on",
             "description": "Date (YYYY-MM-DD, UTC) when SpinScout last verified the RTP on the provider's official source.",
-            "type": "date"
+            "type": "datetime"
           },
           {
             "name": "spinscout_url",
