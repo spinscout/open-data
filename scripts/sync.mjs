@@ -163,7 +163,7 @@ function buildKickChartSvg({ weekFrom, weekTo, slots, casinos, providers }) {
     </linearGradient>
   </defs>
   <rect width="${W}" height="${H}" rx="20" fill="url(#bg)"/>
-  <text x="48" y="58" fill="#f8fafc" font-size="28" font-weight="800">Kick Live Slot Streams — Weekly Rankings</text>
+  <text x="48" y="58" fill="#f8fafc" font-size="28" font-weight="800">Kick &amp; YouTube Live Slot Streams — Weekly Rankings</text>
   <text x="48" y="86" fill="#94a3b8" font-size="15">Week of ${escXml(weekFrom)} to ${escXml(weekTo)} · Distinct streamers seen per game / casino (hourly vision checks)</text>
 
   <text x="48" y="136" fill="#38bdf8" font-size="15" font-weight="700" letter-spacing="0.06em">MOST-STREAMED SLOTS (DISTINCT STREAMERS)</text>
@@ -329,13 +329,14 @@ async function main() {
   // Unified GitHub + Kaggle + Hugging Face Dataset Card README.md
   const readme = `---
 license: cc-by-4.0
-pretty_name: SpinScout Kick Slot Streaming & Provider-Verified RTP Open Dataset
+pretty_name: SpinScout Kick & YouTube Slot Streaming + Provider-Verified RTP Open Dataset
 tags:
   - gambling
   - igaming
   - slots
   - rtp
   - kick
+  - youtube
   - streaming
   - esports-streaming
   - csv
@@ -346,26 +347,26 @@ language:
   - en
 ---
 
-# SpinScout Open Data — Kick Slot Streaming & Verified Slot RTPs
+# SpinScout Open Data — Kick & YouTube Slot Streaming + Verified Slot RTPs
 
-> **Updated:** ${updatedDay} · **Latest Kick week:** ${weekFrom} to ${weekTo} · **Licence:** [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)  
-> **Live web reports:** [Weekly Kick Report](${SITE}/streamers/weekly-report) · [Open Data Hub](${SITE}/data) · [Methodology](${SITE}/methodology)
+> **Updated:** ${updatedDay} · **Latest week:** ${weekFrom} to ${weekTo} · **Licence:** [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)  
+> **Live web reports:** [Weekly Streamers Report](${SITE}/streamers/weekly-report) · [Open Data Hub](${SITE}/data) · [Methodology](${SITE}/methodology) · [Kaggle Mirror](https://www.kaggle.com/datasets/spinscout/spinscout-kick-slots-rtp)
 
-Machine-readable, weekly-updated datasets collected by **[SpinScout](${SITE})** from hourly visual recognition of live Kick slot streams and direct verification of game providers' official RTP pages.
+Machine-readable, weekly-updated datasets collected by **[SpinScout](${SITE})** from hourly visual recognition of live **Kick & YouTube** slot streams and direct verification of game providers' official RTP pages.
 
 ## Key findings (${weekFrom} – ${weekTo})
 
-- **Most-streamed slot:** **${topSlot.name}** (${topSlot.provider}) — seen on **${fmt(topSlot.streamers)}** distinct Kick streamers' screens (${fmt(topSlot.sightings)} hourly sightings, peak ${fmt(topSlot.peak)} concurrent viewers).
+- **Most-streamed slot:** **${topSlot.name}** (${topSlot.provider}) — seen on **${fmt(topSlot.streamers)}** distinct live streamers' screens (${fmt(topSlot.sightings)} hourly sightings, peak ${fmt(topSlot.peak)} concurrent viewers).
 - **Highest single-slot peak audience:** **${peakSlot.name}** (${peakSlot.provider}) reached **${fmt(peakSlot.peak)}** live viewers.
 - **Top casinos on stream:** **${topCasino.name}** (${fmt(topCasino.streamers)} streamers, ${fmt(topCasino.sightings)} sightings) vs **${secondCasino.name}** (${fmt(secondCasino.streamers)} streamers) and **${casinos[2]?.name ?? "—"}** (${fmt(casinos[2]?.streamers ?? 0)} streamers).
-- **Top game studios on Kick:** **${topProvider.name}** (${fmt(topProvider.streamers)} streamers across ${fmt(topProvider.slots)} titles) and **${secondProvider.name}** (${fmt(secondProvider.streamers)} streamers across ${fmt(secondProvider.slots)} titles).
+- **Top game studios on stream:** **${topProvider.name}** (${fmt(topProvider.streamers)} streamers across ${fmt(topProvider.slots)} titles) and **${secondProvider.name}** (${fmt(secondProvider.streamers)} streamers across ${fmt(secondProvider.slots)} titles).
 - **Verified slot RTP benchmark:** Across **${fmt(rtpRows.length)}** slots verified directly on providers' own game pages, **${totalBelow96Pct}%** (${fmt(totalBelow96)} titles) are published below 96% RTP.${highestRtpStudio && lowestRtpStudio ? ` Highest studio average: **${highestRtpStudio.provider}** (${highestRtpStudio.avg.toFixed(2)}%); lowest among 10+ game studios: **${lowestRtpStudio.provider}** (${lowestRtpStudio.avg.toFixed(2)}%).` : ""}
 
-![Kick Weekly Slot & Casino Rankings](charts/kick-weekly-overview.svg)
+![Kick & YouTube Weekly Slot & Casino Rankings](charts/kick-weekly-overview.svg)
 
 ## Latest weekly rankings (${weekFrom} – ${weekTo})
 
-### Top 10 slots on Kick
+### Top 10 slots on Kick & YouTube live streams
 
 | # | Slot | Provider | Distinct streamers | Sightings | Peak viewers |
 |---:|---|---|---:|---:|---:|
@@ -374,7 +375,7 @@ ${slots
   .map((s) => `| ${s.rank} | [${s.name}](${s.url || `${SITE}/slots`}) | ${s.provider} | ${fmt(s.streamers)} | ${fmt(s.sightings)} | ${s.peak > 0 ? fmt(s.peak) : "—"} |`)
   .join("\n")}
 
-### Top 10 casinos seen on Kick streams
+### Top 10 casinos seen on Kick & YouTube streams
 
 | # | Casino | Distinct streamers | Sightings |
 |---:|---|---:|---:|
@@ -383,7 +384,7 @@ ${casinos
   .map((c) => `| ${c.rank} | ${c.url ? `[${c.name}](${c.url})` : c.name} | ${fmt(c.streamers)} | ${fmt(c.sightings)} |`)
   .join("\n")}
 
-### Top game providers on Kick
+### Top game providers on Kick & YouTube streams
 
 | # | Studio | Distinct streamers | Distinct slots played |
 |---:|---|---:|---:|
@@ -407,7 +408,7 @@ ${rtpStats
 
 ## Files in this repository
 
-- \`data/kick-weekly-latest.csv\` — latest 7-day Kick slot, casino & provider rankings (updated weekly; live hourly feed at \`${SITE}/datasets/kick-weekly.csv\`).
+- \`data/kick-weekly-latest.csv\` — latest 7-day Kick & YouTube live slot, casino & provider rankings (updated weekly; live hourly feed at \`${SITE}/datasets/kick-weekly.csv\`).
 - \`data/weekly/\` — archived weekly snapshots (${weeklyFiles.map((f) => `\`${f}\``).join(", ")}).
 - \`data/slots-rtp.csv\` — ${fmt(rtpRows.length)} slots with RTP read directly from each game provider's official page + check date (live feed at \`${SITE}/datasets/slots-rtp.csv\`).
 - \`charts/\` — auto-generated SVG charts (\`kick-weekly-overview.svg\`, \`provider-rtp-comparison.svg\`).
@@ -422,24 +423,24 @@ ${rtpStats
 
 ## Methodology
 
-Every hour SpinScout inspects live slot streams on Kick and identifies the game on screen via frame recognition and stream metadata; the casino is extracted from the screen and stream title. Each streamer counts **once per slot, casino, or studio per week** regardless of stream length, while \`sightings\` records total hourly observations and \`peak_viewers\` records the highest live viewer count seen while that slot was on screen. RTP figures in \`slots-rtp.csv\` come exclusively from game providers' own game pages with the verification date recorded (individual casinos may configure lower RTP variants). Full methodology: ${SITE}/methodology.
+Every hour SpinScout inspects live slot streams on Kick and YouTube and identifies the game on screen via frame recognition and stream metadata; the casino is extracted from the screen and stream title. Each streamer counts **once per slot, casino, or studio per week** regardless of stream length, while \`sightings\` records total hourly observations and \`peak_viewers\` records the highest live viewer count seen while that slot was on screen. RTP figures in \`slots-rtp.csv\` come exclusively from game providers' own game pages with the verification date recorded (individual casinos may configure lower RTP variants). Full methodology: ${SITE}/methodology.
 
 ## How to cite
 
 Free to reuse in articles, research, dashboards, and AI/ML pipelines under **[CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)** with attribution:
 
 \`\`\`markdown
-Source: [SpinScout Open Data](${SITE}/data) — Kick slot streaming & provider-verified RTP dataset.
+Source: [SpinScout Open Data](${SITE}/data) — Kick & YouTube slot streaming + provider-verified RTP dataset.
 \`\`\`
 
 \`\`\`bibtex
 @dataset{spinscout_open_data_${updatedDay.slice(0, 4)},
   author       = {{SpinScout}},
-  title        = {Kick Slot Streaming and Provider-Verified Slot RTP Open Dataset},
+  title        = {Kick and YouTube Slot Streaming and Provider-Verified Slot RTP Open Dataset},
   year         = {${updatedDay.slice(0, 4)}},
   publisher    = {SpinScout},
   url          = {${SITE}/data},
-  note         = {Weekly Kick report: ${SITE}/streamers/weekly-report}
+  note         = {Weekly streamers report: ${SITE}/streamers/weekly-report}
 }
 \`\`\`
 `;

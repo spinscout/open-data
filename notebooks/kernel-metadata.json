@@ -1,6 +1,6 @@
 {
-  "id": "spinscout/kick-slot-streaming-verified-rtp-eda",
-  "title": "Kick Slot Streaming & Verified RTP — Exploratory Analysis",
+  "id": "spinscout/slot-streaming-verified-rtp-eda",
+  "title": "Slot Streaming Verified RTP EDA",
   "code_file": "spinscout-kick-rtp-eda.ipynb",
   "language": "python",
   "kernel_type": "notebook",
