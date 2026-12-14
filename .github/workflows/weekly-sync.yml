@@ -98,3 +98,38 @@ jobs:
         env:
           DEVTO_API_KEY: ${{ secrets.DEVTO_API_KEY }}
         run: node scripts/publish-devto.mjs
+
+      - name: Publish weekly chart to Bluesky (runs when BSKY_HANDLE & BSKY_APP_PASSWORD are set)
+        env:
+          BSKY_HANDLE: ${{ secrets.BSKY_HANDLE }}
+          BSKY_APP_PASSWORD: ${{ secrets.BSKY_APP_PASSWORD }}
+        run: node scripts/publish-bluesky.mjs
+
+      - name: Publish weekly chart to X (runs when X API secrets are set)
+        env:
+          X_API_KEY: ${{ secrets.X_API_KEY }}
+          X_API_SECRET: ${{ secrets.X_API_SECRET }}
+          X_ACCESS_TOKEN: ${{ secrets.X_ACCESS_TOKEN }}
+          X_ACCESS_SECRET: ${{ secrets.X_ACCESS_SECRET }}
+        run: |
+          node scripts/publish-x.mjs
+          if [ -f data/.social-state.json ] && ! git diff --quiet -- data/.social-state.json || git ls-files --others --exclude-standard data/.social-state.json | grep -q .; then
+            git config user.name "SpinScout Data Bot"
+            git config user.email "feedback@spinscout.org"
+            git add data/.social-state.json
+            git commit -m "chore(social): record published X week state"
+            git push
+          fi
+
+      - name: Cut monthly GitHub Release for Zenodo DOI archiving (once per YYYY.MM)
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          YM=$(date -u +%Y.%m)
+          if gh release list --limit 20 --json tagName -q '.[].tagName' | grep -q "^v${YM}"; then
+            echo "Monthly release for ${YM} already exists — skipping."
+            exit 0
+          fi
+          gh release create "v${YM}" \
+            --title "SpinScout Open Data — Monthly Snapshot (${YM})" \
+            --notes "Automated monthly archival release of SpinScout Open Data (https://spinscout.org/data): weekly Kick & YouTube live slot streaming rankings and 2,500+ provider-verified slot RTPs under CC BY 4.0. Concept DOI: https://doi.org/10.5281/zenodo.25190503."
