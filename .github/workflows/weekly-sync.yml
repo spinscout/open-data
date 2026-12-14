@@ -88,6 +88,8 @@ jobs:
               ("README.md", "README.md"),
               ("data/kick-weekly-latest.csv", "data/kick-weekly-latest.csv"),
               ("data/slots-rtp.csv", "data/slots-rtp.csv"),
+              ("charts/kick-weekly-overview.svg", "charts/kick-weekly-overview.svg"),
+              ("charts/provider-rtp-comparison.svg", "charts/provider-rtp-comparison.svg"),
           ]:
               api.upload_file(path_or_fileobj=src, path_in_repo=dst, repo_id=repo_id, repo_type="dataset")
           PY
