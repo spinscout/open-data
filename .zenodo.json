@@ -1,0 +1,40 @@
+{
+  "title": "SpinScout Open Data: Kick & YouTube Slot Streaming Rankings and Provider-Verified Slot RTPs",
+  "description": "<p>Weekly-updated open datasets published by <a href=\"https://spinscout.org/data\">SpinScout</a>:</p><ul><li><strong>kick-weekly-latest.csv</strong> — weekly rankings of slots, online casinos, and game providers observed on live Kick and YouTube gambling streams via hourly automated visual recognition (distinct streamers, sightings, and peak concurrent viewers).</li><li><strong>slots-rtp.csv</strong> — 2,500+ online slots with Return-to-Player (RTP) percentages verified directly on each game studio's official game pages, including verification dates.</li></ul><p>Full methodology: <a href=\"https://spinscout.org/methodology\">https://spinscout.org/methodology</a> · Interactive weekly report: <a href=\"https://spinscout.org/streamers/weekly-report\">https://spinscout.org/streamers/weekly-report</a> · Kaggle mirror: <a href=\"https://www.kaggle.com/datasets/spinscout/spinscout-kick-slots-rtp\">https://www.kaggle.com/datasets/spinscout/spinscout-kick-slots-rtp</a>.</p>",
+  "upload_type": "dataset",
+  "license": "cc-by-4.0",
+  "language": "eng",
+  "creators": [
+    {
+      "name": "SpinScout",
+      "affiliation": "SpinScout (https://spinscout.org)"
+    }
+  ],
+  "keywords": [
+    "online slots",
+    "RTP",
+    "return to player",
+    "Kick streaming",
+    "YouTube live streaming",
+    "iGaming",
+    "casino analytics",
+    "open data"
+  ],
+  "related_identifiers": [
+    {
+      "identifier": "https://spinscout.org/data",
+      "relation": "isSupplementTo",
+      "scheme": "url"
+    },
+    {
+      "identifier": "https://www.kaggle.com/datasets/spinscout/spinscout-kick-slots-rtp",
+      "relation": "isIdenticalTo",
+      "scheme": "url"
+    },
+    {
+      "identifier": "https://github.com/spinscout/open-data",
+      "relation": "isDerivedFrom",
+      "scheme": "url"
+    }
+  ]
+}
