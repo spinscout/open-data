@@ -41,12 +41,15 @@ jobs:
           git commit -m "data: weekly SpinScout open dataset sync (${WEEK})"
           git push
 
-      - name: Mirror to Kaggle Datasets (optional — runs when KAGGLE_USERNAME & KAGGLE_KEY secrets are set)
-        if: ${{ secrets.KAGGLE_USERNAME != '' && secrets.KAGGLE_KEY != '' }}
+      - name: Mirror to Kaggle Datasets (runs when KAGGLE_USERNAME & KAGGLE_KEY secrets are set)
         env:
           KAGGLE_USERNAME: ${{ secrets.KAGGLE_USERNAME }}
           KAGGLE_KEY: ${{ secrets.KAGGLE_KEY }}
         run: |
+          if [ -z "$KAGGLE_USERNAME" ] || [ -z "$KAGGLE_KEY" ]; then
+            echo "Kaggle secrets not configured — skipping."
+            exit 0
+          fi
           pip install -q kaggle
           mkdir -p /tmp/kaggle-pkg
           cp data/kick-weekly-latest.csv data/slots-rtp.csv README.md dataset-metadata.json /tmp/kaggle-pkg/
@@ -54,12 +57,15 @@ jobs:
           kaggle datasets version -p /tmp/kaggle-pkg -m "Weekly SpinScout sync $(date -u +%Y-%m-%d)" --dir-mode zip \
             || kaggle datasets create -p /tmp/kaggle-pkg --dir-mode zip -u
 
-      - name: Mirror to Hugging Face Datasets (optional — runs when HF_TOKEN & HF_DATASET_REPO secrets are set)
-        if: ${{ secrets.HF_TOKEN != '' && vars.HF_DATASET_REPO != '' }}
+      - name: Mirror to Hugging Face Datasets (runs when HF_TOKEN & HF_DATASET_REPO are set)
         env:
           HF_TOKEN: ${{ secrets.HF_TOKEN }}
           HF_DATASET_REPO: ${{ vars.HF_DATASET_REPO }}
         run: |
+          if [ -z "$HF_TOKEN" ] || [ -z "$HF_DATASET_REPO" ]; then
+            echo "Hugging Face credentials not configured — skipping."
+            exit 0
+          fi
           pip install -q huggingface_hub
           python3 - <<'PY'
           import os
