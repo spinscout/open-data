@@ -1,12 +1,13 @@
 ---
 license: cc-by-4.0
-pretty_name: SpinScout Kick Slot Streaming & Provider-Verified RTP Open Dataset
+pretty_name: SpinScout Kick & YouTube Slot Streaming + Provider-Verified RTP Open Dataset
 tags:
   - gambling
   - igaming
   - slots
   - rtp
   - kick
+  - youtube
   - streaming
   - esports-streaming
   - csv
@@ -17,26 +18,26 @@ language:
   - en
 ---
 
-# SpinScout Open Data — Kick Slot Streaming & Verified Slot RTPs
+# SpinScout Open Data — Kick & YouTube Slot Streaming + Verified Slot RTPs
 
-> **Updated:** 2026-12-14 · **Latest Kick week:** 2026-12-07 to 2026-12-13 · **Licence:** [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)  
-> **Live web reports:** [Weekly Kick Report](https://spinscout.org/streamers/weekly-report) · [Open Data Hub](https://spinscout.org/data) · [Methodology](https://spinscout.org/methodology)
+> **Updated:** 2026-12-14 · **Latest week:** 2026-12-07 to 2026-12-13 · **Licence:** [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)  
+> **Live web reports:** [Weekly Streamers Report](https://spinscout.org/streamers/weekly-report) · [Open Data Hub](https://spinscout.org/data) · [Methodology](https://spinscout.org/methodology) · [Kaggle Mirror](https://www.kaggle.com/datasets/spinscout/spinscout-kick-slots-rtp)
 
-Machine-readable, weekly-updated datasets collected by **[SpinScout](https://spinscout.org)** from hourly visual recognition of live Kick slot streams and direct verification of game providers' official RTP pages.
+Machine-readable, weekly-updated datasets collected by **[SpinScout](https://spinscout.org)** from hourly visual recognition of live **Kick & YouTube** slot streams and direct verification of game providers' official RTP pages.
 
 ## Key findings (2026-12-07 – 2026-12-13)
 
-- **Most-streamed slot:** **Gates of Olympus** (Pragmatic Play) — seen on **253** distinct Kick streamers' screens (325 hourly sightings, peak 43,114 concurrent viewers).
+- **Most-streamed slot:** **Gates of Olympus** (Pragmatic Play) — seen on **253** distinct live streamers' screens (325 hourly sightings, peak 43,114 concurrent viewers).
 - **Highest single-slot peak audience:** **Sweet Rush Bonanza** (Pragmatic Play) reached **43,922** live viewers.
-- **Top casinos on stream:** **Stake** (823 streamers, 64,388 sightings) vs **Roobet** (163 streamers) and **Rainbet** (144 streamers).
-- **Top game studios on Kick:** **Pragmatic Play** (1,153 streamers across 293 titles) and **Hacksaw Gaming** (542 streamers across 112 titles).
+- **Top casinos on stream:** **Stake** (823 streamers, 64,369 sightings) vs **Roobet** (163 streamers) and **Rainbet** (144 streamers).
+- **Top game studios on stream:** **Pragmatic Play** (1,153 streamers across 293 titles) and **Hacksaw Gaming** (542 streamers across 112 titles).
 - **Verified slot RTP benchmark:** Across **2,583** slots verified directly on providers' own game pages, **13.2%** (342 titles) are published below 96% RTP. Highest studio average: **1spin4win** (97.15%); lowest among 10+ game studios: **Yggdrasil Gaming** (95.82%).
 
-![Kick Weekly Slot & Casino Rankings](charts/kick-weekly-overview.svg)
+![Kick & YouTube Weekly Slot & Casino Rankings](charts/kick-weekly-overview.svg)
 
 ## Latest weekly rankings (2026-12-07 – 2026-12-13)
 
-### Top 10 slots on Kick
+### Top 10 slots on Kick & YouTube live streams
 
 | # | Slot | Provider | Distinct streamers | Sightings | Peak viewers |
 |---:|---|---|---:|---:|---:|
@@ -51,22 +52,22 @@ Machine-readable, weekly-updated datasets collected by **[SpinScout](https://spi
 | 9 | [Sweet Bonanza 1000](https://spinscout.org/slots/sweet-bonanza-1000) | Pragmatic Play | 50 | 67 | 30,162 |
 | 10 | [Le Bandit](https://spinscout.org/slots/le-bandit) | Hacksaw Gaming | 50 | 58 | 2,977 |
 
-### Top 10 casinos seen on Kick streams
+### Top 10 casinos seen on Kick & YouTube streams
 
 | # | Casino | Distinct streamers | Sightings |
 |---:|---|---:|---:|
-| 1 | [Stake](https://spinscout.org/casinos/stake) | 823 | 64,388 |
+| 1 | [Stake](https://spinscout.org/casinos/stake) | 823 | 64,369 |
 | 2 | [Roobet](https://spinscout.org/casinos/roobet) | 163 | 12,299 |
 | 3 | [Rainbet](https://spinscout.org/casinos/rainbet) | 144 | 10,714 |
-| 4 | [Shuffle](https://spinscout.org/casinos/shuffle) | 92 | 7,544 |
-| 5 | [Gamba](https://spinscout.org/casinos/gamba) | 84 | 5,979 |
+| 4 | [Shuffle](https://spinscout.org/casinos/shuffle) | 92 | 7,533 |
+| 5 | [Gamba](https://spinscout.org/casinos/gamba) | 84 | 5,968 |
 | 6 | [1xBet](https://spinscout.org/casinos/1xbet) | 59 | 1,304 |
 | 7 | [Gamdom](https://spinscout.org/casinos/gamdom) | 41 | 2,109 |
 | 8 | [BC Game](https://spinscout.org/casinos/bc-game) | 37 | 1,359 |
 | 9 | 1WIN | 34 | 72 |
 | 10 | [Vavada](https://spinscout.org/casinos/vavada) | 32 | 491 |
 
-### Top game providers on Kick
+### Top game providers on Kick & YouTube streams
 
 | # | Studio | Distinct streamers | Distinct slots played |
 |---:|---|---:|---:|
@@ -101,7 +102,7 @@ Machine-readable, weekly-updated datasets collected by **[SpinScout](https://spi
 
 ## Files in this repository
 
-- `data/kick-weekly-latest.csv` — latest 7-day Kick slot, casino & provider rankings (updated weekly; live hourly feed at `https://spinscout.org/datasets/kick-weekly.csv`).
+- `data/kick-weekly-latest.csv` — latest 7-day Kick & YouTube live slot, casino & provider rankings (updated weekly; live hourly feed at `https://spinscout.org/datasets/kick-weekly.csv`).
 - `data/weekly/` — archived weekly snapshots (`kick-weekly-2026-12-13.csv`, `kick-weekly-2026-12-12.csv`).
 - `data/slots-rtp.csv` — 2,583 slots with RTP read directly from each game provider's official page + check date (live feed at `https://spinscout.org/datasets/slots-rtp.csv`).
 - `charts/` — auto-generated SVG charts (`kick-weekly-overview.svg`, `provider-rtp-comparison.svg`).
@@ -116,23 +117,23 @@ Machine-readable, weekly-updated datasets collected by **[SpinScout](https://spi
 
 ## Methodology
 
-Every hour SpinScout inspects live slot streams on Kick and identifies the game on screen via frame recognition and stream metadata; the casino is extracted from the screen and stream title. Each streamer counts **once per slot, casino, or studio per week** regardless of stream length, while `sightings` records total hourly observations and `peak_viewers` records the highest live viewer count seen while that slot was on screen. RTP figures in `slots-rtp.csv` come exclusively from game providers' own game pages with the verification date recorded (individual casinos may configure lower RTP variants). Full methodology: https://spinscout.org/methodology.
+Every hour SpinScout inspects live slot streams on Kick and YouTube and identifies the game on screen via frame recognition and stream metadata; the casino is extracted from the screen and stream title. Each streamer counts **once per slot, casino, or studio per week** regardless of stream length, while `sightings` records total hourly observations and `peak_viewers` records the highest live viewer count seen while that slot was on screen. RTP figures in `slots-rtp.csv` come exclusively from game providers' own game pages with the verification date recorded (individual casinos may configure lower RTP variants). Full methodology: https://spinscout.org/methodology.
 
 ## How to cite
 
 Free to reuse in articles, research, dashboards, and AI/ML pipelines under **[CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)** with attribution:
 
 ```markdown
-Source: [SpinScout Open Data](https://spinscout.org/data) — Kick slot streaming & provider-verified RTP dataset.
+Source: [SpinScout Open Data](https://spinscout.org/data) — Kick & YouTube slot streaming + provider-verified RTP dataset.
 ```
 
 ```bibtex
 @dataset{spinscout_open_data_2026,
   author       = {{SpinScout}},
-  title        = {Kick Slot Streaming and Provider-Verified Slot RTP Open Dataset},
+  title        = {Kick and YouTube Slot Streaming and Provider-Verified Slot RTP Open Dataset},
   year         = {2026},
   publisher    = {SpinScout},
   url          = {https://spinscout.org/data},
-  note         = {Weekly Kick report: https://spinscout.org/streamers/weekly-report}
+  note         = {Weekly streamers report: https://spinscout.org/streamers/weekly-report}
 }
 ```

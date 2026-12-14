@@ -15,7 +15,7 @@
     </linearGradient>
   </defs>
   <rect width="1200" height="680" rx="20" fill="url(#bg)"/>
-  <text x="48" y="58" fill="#f8fafc" font-size="28" font-weight="800">Kick Live Slot Streams — Weekly Rankings</text>
+  <text x="48" y="58" fill="#f8fafc" font-size="28" font-weight="800">Kick &amp; YouTube Live Slot Streams — Weekly Rankings</text>
   <text x="48" y="86" fill="#94a3b8" font-size="15">Week of 2026-12-07 to 2026-12-13 · Distinct streamers seen per game / casino (hourly vision checks)</text>
 
   <text x="48" y="136" fill="#38bdf8" font-size="15" font-weight="700" letter-spacing="0.06em">MOST-STREAMED SLOTS (DISTINCT STREAMERS)</text>
@@ -81,7 +81,7 @@
   
         <g transform="translate(630, 152)">
           <text x="0" y="14" fill="#e2e8f0" font-size="14" font-weight="600">Stake</text>
-          <text x="460" y="14" text-anchor="end" fill="#94a3b8" font-size="12">64,388 sightings</text>
+          <text x="460" y="14" text-anchor="end" fill="#94a3b8" font-size="12">64,369 sightings</text>
           <rect x="0" y="22" width="460" height="18" rx="6" fill="#1e293b" />
           <rect x="0" y="22" width="460" height="18" rx="6" fill="url(#barGold)" />
           <text x="470" y="36" fill="#f8fafc" font-size="13" font-weight="700">823</text>
@@ -102,14 +102,14 @@
         </g>
         <g transform="translate(630, 314)">
           <text x="0" y="14" fill="#e2e8f0" font-size="14" font-weight="600">Shuffle</text>
-          <text x="460" y="14" text-anchor="end" fill="#94a3b8" font-size="12">7,544 sightings</text>
+          <text x="460" y="14" text-anchor="end" fill="#94a3b8" font-size="12">7,533 sightings</text>
           <rect x="0" y="22" width="460" height="18" rx="6" fill="#1e293b" />
           <rect x="0" y="22" width="51" height="18" rx="6" fill="url(#barGold)" />
           <text x="61" y="36" fill="#f8fafc" font-size="13" font-weight="700">92</text>
         </g>
         <g transform="translate(630, 368)">
           <text x="0" y="14" fill="#e2e8f0" font-size="14" font-weight="600">Gamba</text>
-          <text x="460" y="14" text-anchor="end" fill="#94a3b8" font-size="12">5,979 sightings</text>
+          <text x="460" y="14" text-anchor="end" fill="#94a3b8" font-size="12">5,968 sightings</text>
           <rect x="0" y="22" width="460" height="18" rx="6" fill="#1e293b" />
           <rect x="0" y="22" width="47" height="18" rx="6" fill="url(#barGold)" />
           <text x="57" y="36" fill="#f8fafc" font-size="13" font-weight="700">84</text>

@@ -8,7 +8,7 @@ Hi [Name],
 
 Sharing our weekly dataset tracking live Kick slot streams (hourly visual game + casino recognition) for 2026-12-07–2026-12-13:
 
-- **Casinos on stream:** Stake appeared on **823** distinct streamers' channels (64,388 sightings), ahead of Roobet (163), Rainbet (144), and Shuffle (92).
+- **Casinos on stream:** Stake appeared on **823** distinct streamers' channels (64,369 sightings), ahead of Roobet (163), Rainbet (144), and Shuffle (92).
 - **Studios:** Pragmatic Play led with **1,153** streamers across 293 titles, followed by Hacksaw Gaming (542 across 112 titles) and Nolimit City (197).
 - **Top games:** Gates of Olympus (253 streamers, 43,114 peak viewers), Sweet Bonanza (199), and Wanted Dead or a Wild (126).
 
