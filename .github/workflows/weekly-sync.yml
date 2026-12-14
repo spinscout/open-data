@@ -57,6 +57,7 @@ jobs:
           sed -i "s|REPLACE_WITH_KAGGLE_USERNAME|${KAGGLE_USERNAME}|g" /tmp/kaggle-pkg/dataset-metadata.json
           kaggle datasets version -p /tmp/kaggle-pkg -m "Weekly SpinScout sync $(date -u +%Y-%m-%d)" --dir-mode zip \
             || kaggle datasets create -p /tmp/kaggle-pkg --dir-mode zip -u
+          kaggle datasets metadata "${KAGGLE_USERNAME}/spinscout-kick-slots-rtp" --update -p /tmp/kaggle-pkg || true
 
       - name: Mirror to Hugging Face Datasets (runs when HF_TOKEN & HF_DATASET_REPO are set)
         env:
