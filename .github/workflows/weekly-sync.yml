@@ -41,16 +41,17 @@ jobs:
           git commit -m "data: weekly SpinScout open dataset sync (${WEEK})"
           git push
 
-      - name: Mirror to Kaggle Datasets (runs when KAGGLE_USERNAME & KAGGLE_KEY secrets are set)
+      - name: Mirror to Kaggle Datasets (runs when KAGGLE_USERNAME & KAGGLE_API_TOKEN/KAGGLE_KEY secrets are set)
         env:
           KAGGLE_USERNAME: ${{ secrets.KAGGLE_USERNAME }}
+          KAGGLE_API_TOKEN: ${{ secrets.KAGGLE_API_TOKEN }}
           KAGGLE_KEY: ${{ secrets.KAGGLE_KEY }}
         run: |
-          if [ -z "$KAGGLE_USERNAME" ] || [ -z "$KAGGLE_KEY" ]; then
+          if [ -z "$KAGGLE_USERNAME" ] || { [ -z "$KAGGLE_API_TOKEN" ] && [ -z "$KAGGLE_KEY" ]; }; then
             echo "Kaggle secrets not configured — skipping."
             exit 0
           fi
-          pip install -q kaggle
+          pip install -q --upgrade kaggle
           mkdir -p /tmp/kaggle-pkg
           cp data/kick-weekly-latest.csv data/slots-rtp.csv README.md dataset-metadata.json /tmp/kaggle-pkg/
           sed -i "s|REPLACE_WITH_KAGGLE_USERNAME|${KAGGLE_USERNAME}|g" /tmp/kaggle-pkg/dataset-metadata.json
